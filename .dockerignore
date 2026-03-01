@@ -1,0 +1,10 @@
+# Ignore the Git directory
+.git
+
+# Ignore .github directory
+.github
+
+# Ignore all markdown files except README.md
+*.md
+!README.md
+
