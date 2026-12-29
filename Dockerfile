@@ -1,5 +1,5 @@
 # Stage 1: Build the Go application
-FROM golang:1.25 AS builder
+FROM golang:1.27 AS builder
 
 ARG GITSHA=unknown
 ARG VERSION=unknown
